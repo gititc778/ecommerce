@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "Hash": "aP0XDQnbdX1igsdxjoep8v3Va3Y1dm+5vYEPimUXy5E=",
+  "Source": "ECommerceApp",
+  "BasePath": "_content/ECommerceApp",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [
+    {
+      "Name": "ECommerceApp/wwwroot",
+      "Source": "ECommerceApp",
+      "ContentRoot": "/home/danish/docker/ecommerceapp/wwwroot/",
+      "BasePath": "_content/ECommerceApp",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": [
+    {
+      "Identity": "/home/danish/docker/ecommerceapp/wwwroot/css/site.css",
+      "SourceId": "ECommerceApp",
+      "SourceType": "Discovered",
+      "ContentRoot": "/home/danish/docker/ecommerceapp/wwwroot/",
+      "BasePath": "_content/ECommerceApp",
+      "RelativePath": "css/site.css",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot/css/site.css"
+    }
+  ]
+}
